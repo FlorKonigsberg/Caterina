@@ -23,6 +23,21 @@ const observer = new IntersectionObserver(entries => entries.forEach(entry => {
 }), {threshold: .12});
 document.querySelectorAll('section, .card').forEach(element => observer.observe(element));
 
+const staggerGroups = document.querySelectorAll('.process-grid, .deliverables-grid, .faq');
+staggerGroups.forEach(group => {
+  const items = group.matches('.faq') ? group.querySelectorAll('details') : group.children;
+  const staggerObserver = new IntersectionObserver(entries => entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+    const index = [...items].indexOf(entry.target);
+    entry.target.animate(
+      [{opacity: 0, transform: 'translateY(18px)'}, {opacity: 1, transform: 'translateY(0)'}],
+      {duration: 550, delay: (index % 3) * 90, easing: 'cubic-bezier(.2,.7,.2,1)', fill: 'both'}
+    );
+    staggerObserver.unobserve(entry.target);
+  }), {threshold: .2});
+  [...items].forEach(item => staggerObserver.observe(item));
+});
+
 const videos = document.querySelectorAll('.card video');
 videos.forEach(video => {
   video.setAttribute('title', 'Tocá para ampliar');
