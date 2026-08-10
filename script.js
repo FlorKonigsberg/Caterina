@@ -1,0 +1,24 @@
+const header = document.querySelector('.nav');
+const menu = document.querySelector('.menu');
+menu.addEventListener('click', () => {
+  const open = header.classList.toggle('open');
+  menu.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('nav a').forEach(link => link.addEventListener('click', () => header.classList.remove('open')));
+
+const filterButtons = document.querySelectorAll('.filters button');
+const cards = document.querySelectorAll('.card');
+filterButtons.forEach(button => button.addEventListener('click', () => {
+  filterButtons.forEach(item => item.classList.remove('active'));
+  button.classList.add('active');
+  const selected = button.dataset.filter;
+  cards.forEach(card => card.classList.toggle('hidden', selected !== 'all' && !card.classList.contains(selected)));
+}));
+
+const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+  if (entry.isIntersecting) entry.target.animate(
+    [{opacity: 0, transform: 'translateY(22px)'}, {opacity: 1, transform: 'translateY(0)'}],
+    {duration: 650, easing: 'cubic-bezier(.2,.7,.2,1)', fill: 'both'}
+  );
+}), {threshold: .12});
+document.querySelectorAll('section, .card').forEach(element => observer.observe(element));
