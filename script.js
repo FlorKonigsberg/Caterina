@@ -22,3 +22,11 @@ const observer = new IntersectionObserver(entries => entries.forEach(entry => {
   );
 }), {threshold: .12});
 document.querySelectorAll('section, .card').forEach(element => observer.observe(element));
+
+const videos = document.querySelectorAll('.card video');
+videos.forEach(video => {
+  video.setAttribute('title', 'Tocá para ampliar');
+  video.addEventListener('dblclick', () => {
+    if (video.requestFullscreen) video.requestFullscreen();
+  });
+});
