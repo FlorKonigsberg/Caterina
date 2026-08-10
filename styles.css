@@ -265,39 +265,49 @@ nav a:hover::after{width:100%}
 }
 .grid{
   display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:26px;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:38px 24px;
+  max-width:1180px;
+  margin:0 auto;
 }
 .card{
   position:relative;
-  padding:10px 10px 18px;
-  border:2px solid var(--rust);
-  border-radius:18px;
-  background:rgba(255,250,241,.70);
-  box-shadow:5px 5px 0 rgba(185,65,29,.15);
-  transition:transform .3s ease,box-shadow .3s ease;
+  min-width:0;
+  padding:0;
+  border:0;
+  border-radius:0;
+  background:transparent;
+  box-shadow:none;
+  transition:transform .3s ease;
 }
 .card.hidden{display:none}
 .card:hover{
-  transform:translateY(-6px) rotate(-.35deg);
-  box-shadow:8px 9px 0 rgba(185,65,29,.18);
+  transform:translateY(-4px);
+  box-shadow:none;
 }
-.card .placeholder{
+.card .placeholder,
+.card video{
+  display:block;
+  width:100%;
   aspect-ratio:4/5;
-  border-radius:10px;
+  max-height:390px;
+  border-radius:8px;
+  object-fit:cover;
+  background:#171714;
 }
 .card h3{
-  margin:7px 4px 0;
+  margin:5px 0 0;
   font-family:"Arial Narrow","Helvetica Neue Condensed",Impact,sans-serif;
-  font-size:2.2rem;
+  font-size:1.45rem;
   font-weight:900;
-  letter-spacing:-.04em;
+  letter-spacing:-.025em;
   text-transform:uppercase;
   color:var(--rust);
 }
 .card small{
   display:block;
-  margin:14px 4px 0;
+  margin:12px 0 0;
+  font-size:.68rem;
   font-weight:800;
   letter-spacing:.12em;
 }
@@ -479,7 +489,10 @@ footer{
   }
   .about{grid-template-columns:1fr}
   .about::after{font-size:1.4rem;right:4%}
-  .grid{grid-template-columns:1fr 1fr}
+  .grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:34px 20px;
+  }
   .service-list article{grid-template-columns:35px 1fr}
   .service-list p{grid-column:2}
   .contact-links,.rates{flex-direction:column;gap:18px}
@@ -496,11 +509,15 @@ footer{
       var(--stripe) 40vw
     );
   }
-  .grid{grid-template-columns:1fr}
+  .grid{
+    grid-template-columns:1fr;
+    max-width:320px;
+    gap:34px;
+  }
   .hero h1{font-size:23vw}
   .section-title{display:block}
   .section-title h2{margin-top:20px}
   .about,.work,.services,.contact,.why{padding:80px 6vw}
-  .card{border-radius:14px}
+  .card{border-radius:0}
   .contact::after{font-size:3rem}
 }
