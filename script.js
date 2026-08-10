@@ -29,4 +29,18 @@ videos.forEach(video => {
   video.addEventListener('dblclick', () => {
     if (video.requestFullscreen) video.requestFullscreen();
   });
+  video.addEventListener('play', () => video.closest('.video-wrap').classList.add('playing'));
+  video.addEventListener('pause', () => video.closest('.video-wrap').classList.remove('playing'));
 });
+
+document.querySelectorAll('.play-btn').forEach(button => button.addEventListener('click', () => {
+  const wrap = button.closest('.video-wrap');
+  const video = wrap.querySelector('video');
+  const source = video.querySelector('source');
+  if (source.dataset.src) {
+    source.src = source.dataset.src;
+    delete source.dataset.src;
+    video.load();
+  }
+  video.play();
+}));

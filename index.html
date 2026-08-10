@@ -5,6 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Portfolio UGC de Caterina Kosower">
   <title>Caterina Kosower — UGC Creator</title>
+  <meta name="theme-color" content="#b9411d">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Caterina Kosower — UGC Creator">
+  <meta property="og:description" content="Contenido genuino, natural y estratégico para marcas de moda, lifestyle y belleza.">
+  <meta property="og:image" content="assets/img/portada.jpg">
+  <meta property="og:locale" content="es_AR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Caterina Kosower — UGC Creator">
+  <meta name="twitter:description" content="Contenido genuino, natural y estratégico para marcas de moda, lifestyle y belleza.">
+  <meta name="twitter:image" content="assets/img/portada.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Italiana&display=swap" rel="stylesheet">
@@ -16,7 +27,7 @@
     <button class="menu" aria-label="Abrir menú" aria-expanded="false">MENÚ</button>
     <nav>
       <a href="#sobre-mi">Sobre mí</a><a href="#trabajo">Mi trabajo</a>
-      <a href="#servicios">Servicios</a><a href="#contacto">Contacto</a>
+      <a href="#servicios">Servicios</a><a href="trabajemos-juntos.html">Trabajemos juntos</a><a href="#contacto">Contacto</a>
     </nav>
   </header>
 
@@ -26,7 +37,8 @@
       <h1>CATERINA<br><em>KOSOWER</em></h1>
       <p>Contenido genuino, natural y estratégico para marcas de moda, lifestyle y belleza.</p>
       <a class="button" href="#trabajo">VER MI TRABAJO</a>
-      <div class="hero-photo placeholder"><span>TU FOTO PRINCIPAL</span></div>
+      <a class="button button-secondary" href="trabajemos-juntos.html">TRABAJEMOS JUNTOS</a>
+      <img class="hero-photo" src="assets/img/portada.jpg" alt="Caterina Kosower, creadora de contenido UGC" width="1800" height="1350">
     </section>
 
     <section class="about" id="sobre-mi">
@@ -42,16 +54,23 @@
     <section class="work" id="trabajo">
       <div class="section-title"><p>02 — PORTFOLIO</p><h2>MI TRABAJO</h2></div>
       <div class="filters" aria-label="Filtrar proyectos">
-        <button class="active" data-filter="all">Todo</button><button data-filter="beauty">Beauty</button>
+        <button class="active" data-filter="all">Mi trabajo</button><button data-filter="beauty">Beauty</button>
         <button data-filter="moda">Moda</button><button data-filter="lifestyle">Lifestyle</button>
       </div>
       <div class="grid">
-        <article class="card tall beauty"><div class="placeholder">AGREGÁ TU VIDEO</div><small>BEAUTY</small><h3>Cuidado del pelo</h3></article>
-        <article class="card moda"><div class="placeholder">AGREGÁ TU VIDEO</div><small>MODA</small><h3>Outfits</h3></article>
-        <article class="card lifestyle"><div class="placeholder">AGREGÁ TU VIDEO</div><small>LIFESTYLE</small><h3>Viaje + rutina</h3></article>
-        <article class="card beauty"><div class="placeholder">AGREGÁ TU VIDEO</div><small>BEAUTY</small><h3>Bazar & beauty</h3></article>
-        <article class="card lifestyle"><div class="placeholder">AGREGÁ TU VIDEO</div><small>EXPERIENCIAS</small><h3>Spa</h3></article>
-        <article class="card moda"><div class="placeholder">AGREGÁ TU VIDEO</div><small>PRODUCTO</small><h3>Unboxing</h3></article>
+        <article class="card beauty"><div class="video-wrap"><video controls muted playsinline preload="none" poster="assets/posters/beauty-asmr.jpg"><source data-src="videos/beauty-asmr.mp4"></video><button class="play-btn" aria-label="Reproducir video"></button></div><small>BEAUTY</small><h3>Beauty ASMR</h3></article>
+        <article class="card beauty"><div class="video-wrap"><video controls muted playsinline preload="none" poster="assets/posters/beauty-web-skincare.jpg"><source data-src="videos/beauty-web-skincare.mov"></video><button class="play-btn" aria-label="Reproducir video"></button></div><small>SKINCARE</small><h3>Beauty Web</h3></article>
+        <article class="card beauty"><div class="video-wrap"><video controls muted playsinline preload="none" poster="assets/posters/giorgi-pelos.jpg"><source data-src="videos/giorgi-pelos.mov"></video><button class="play-btn" aria-label="Reproducir video"></button></div><small>CUIDADO DEL PELO</small><h3>Giorgi</h3></article>
+        <article class="card beauty"><div class="video-wrap"><video controls muted playsinline preload="none" poster="assets/posters/maquillaje-4-productos.jpg"><source data-src="videos/maquillaje-4-productos.mov"></video><button class="play-btn" aria-label="Reproducir video"></button></div><small>BEAUTY</small><h3>Maquillaje</h3></article>
+        <article class="card lifestyle"><div class="video-wrap"><video controls muted playsinline preload="none" poster="assets/posters/presentacion-cate.jpg"><source data-src="videos/presentacion-cate.mov"></video><button class="play-btn" aria-label="Reproducir video"></button></div><small>CREADORA UGC</small><h3>Presentación</h3></article>
+        <article class="card beauty"><div class="video-wrap"><video controls muted playsinline preload="none" poster="assets/posters/productos-pelo-lola.jpg"><source data-src="videos/productos-pelo-lola.mov"></video><button class="play-btn" aria-label="Reproducir video"></button></div><small>CUIDADO DEL PELO</small><h3>Productos Lola</h3></article>
+        <article class="card lifestyle"><div class="video-wrap"><video controls muted playsinline preload="none" poster="assets/posters/spa-experiencia.jpg"><source data-src="videos/spa-experiencia.mov"></video><button class="play-btn" aria-label="Reproducir video"></button></div><small>EXPERIENCIAS</small><h3>Spa</h3></article>
+        <article class="card moda"><div class="video-wrap"><video controls muted playsinline preload="none" poster="assets/posters/sportline.jpg"><source data-src="videos/sportline.mov"></video><button class="play-btn" aria-label="Reproducir video"></button></div><small>MODA</small><h3>Sportline</h3></article>
+        <article class="card lifestyle"><div class="video-wrap"><video controls muted playsinline preload="none" poster="assets/posters/stanley-vs-owala.jpg"><source data-src="videos/stanley-vs-owala.mov"></video><button class="play-btn" aria-label="Reproducir video"></button></div><small>PRODUCTO</small><h3>Stanley vs. Owala</h3></article>
+        <article class="card lifestyle"><div class="video-wrap"><video controls muted playsinline preload="none" poster="assets/posters/trends-cerd-lifestyle.jpg"><source data-src="videos/trends-cerd-lifestyle.mov"></video><button class="play-btn" aria-label="Reproducir video"></button></div><small>LIFESTYLE + TRENDS</small><h3>Trends</h3></article>
+        <article class="card beauty"><div class="video-wrap"><video controls muted playsinline preload="none" poster="assets/posters/unboxing-asmr.jpg"><source data-src="videos/unboxing-asmr.mov"></video><button class="play-btn" aria-label="Reproducir video"></button></div><small>UNBOXING</small><h3>ASMR</h3></article>
+        <article class="card lifestyle"><div class="video-wrap"><video controls muted playsinline preload="none" poster="assets/posters/unboxing-con-sonido.jpg"><source data-src="videos/unboxing-con-sonido.mov"></video><button class="play-btn" aria-label="Reproducir video"></button></div><small>UNBOXING</small><h3>Con sonido</h3></article>
+        <article class="card moda"><div class="video-wrap"><video controls muted playsinline preload="none" poster="assets/posters/valca.jpg"><source data-src="videos/valca.mov"></video><button class="play-btn" aria-label="Reproducir video"></button></div><small>MODA</small><h3>Valca</h3></article>
       </div>
     </section>
 
@@ -80,6 +99,7 @@
       <div class="contact-links"><a href="mailto:kosowerc@gmail.com">kosowerc@gmail.com</a><a href="https://instagram.com/catekosower_" target="_blank" rel="noreferrer">@catekosower_</a></div>
     </section>
   </main>
+  <a class="whatsapp-float" href="https://wa.me/5491130305000?text=Hola%20Cate%21%20Quiero%20consultarte%20por%20una%20propuesta%20UGC." target="_blank" rel="noreferrer" aria-label="Escribirle a Caterina por WhatsApp">WhatsApp</a>
   <footer><span>© 2026 CATERINA KOSOWER</span><a href="#inicio">VOLVER ARRIBA ↑</a></footer>
   <script src="script.js"></script>
 </body>

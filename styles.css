@@ -290,6 +290,41 @@ nav a:hover::after{width:100%}
   object-fit:cover;
   background:#171714;
 }
+.video-wrap{position:relative}
+.play-btn{
+  position:absolute;
+  top:50%;
+  left:50%;
+  width:56px;
+  height:56px;
+  padding:0;
+  border:2px solid var(--white);
+  border-radius:50%;
+  background:rgba(42,33,28,.45);
+  cursor:pointer;
+  transform:translate(-50%,-50%);
+  transition:transform .2s ease,background .2s ease,opacity .2s ease;
+}
+.play-btn::before{
+  content:"";
+  position:absolute;
+  top:50%;
+  left:57%;
+  width:0;
+  height:0;
+  border-style:solid;
+  border-width:9px 0 9px 15px;
+  border-color:transparent transparent transparent var(--white);
+  transform:translate(-50%,-50%);
+}
+.play-btn:hover{
+  background:var(--rust);
+  transform:translate(-50%,-50%) scale(1.08);
+}
+.video-wrap.playing .play-btn{
+  opacity:0;
+  pointer-events:none;
+}
 .card h3{
   margin:5px 0 0;
   font-family:"Arial Narrow","Helvetica Neue Condensed",Impact,sans-serif;
