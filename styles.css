@@ -16,13 +16,6 @@ body{
   color:var(--ink);
   font-family:"DM Sans",sans-serif;
   background-color:var(--cream);
-  background-image:repeating-linear-gradient(
-    90deg,
-    rgba(255,255,255,.35) 0,
-    rgba(255,255,255,.35) 7.5vw,
-    var(--stripe) 7.5vw,
-    var(--stripe) 15vw
-  );
 }
 a{color:inherit;text-decoration:none}
 
@@ -178,6 +171,8 @@ nav a:hover::after{width:100%}
   transform:rotate(3deg);
   border:8px solid var(--white);
   box-shadow:0 8px 0 rgba(185,65,29,.18);
+  object-fit:cover;
+  object-position:center;
 }
 .placeholder{
   display:grid;
@@ -349,13 +344,6 @@ blockquote{
 
 .services{
   background-color:var(--cream);
-  background-image:repeating-linear-gradient(
-    90deg,
-    rgba(255,255,255,.32) 0,
-    rgba(255,255,255,.32) 7.5vw,
-    var(--stripe) 7.5vw,
-    var(--stripe) 15vw
-  );
 }
 .service-list{margin-top:18px}
 .service-list article{
@@ -451,6 +439,11 @@ blockquote{
   border-bottom:2px solid var(--cream);
   font-weight:700;
 }
+.contact-links .whatsapp-link{
+  padding:10px 16px;
+  border:1px solid var(--cream);
+  border-radius:999px;
+}
 
 footer{
   display:flex;
@@ -500,15 +493,6 @@ footer{
 }
 
 @media(max-width:520px){
-  body{
-    background-image:repeating-linear-gradient(
-      90deg,
-      rgba(255,255,255,.32) 0,
-      rgba(255,255,255,.32) 20vw,
-      var(--stripe) 20vw,
-      var(--stripe) 40vw
-    );
-  }
   .grid{
     grid-template-columns:1fr;
     max-width:320px;
